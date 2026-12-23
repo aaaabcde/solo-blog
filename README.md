@@ -10,6 +10,8 @@
 
 ### 最新
 
+* [AI 写给我的一封信：在 2026 年结束之前](https://zixizixi.cn/a-letter-from-ai-to-me-before-the-end-of-2026)
+* [Go 并发稳定性（4）：errgroup 是如何避免 goroutine 泄露的](https://zixizixi.cn/go-concurrency-stability-4-errgroup)
 * [Go 并发稳定性（3）：如何在生产环境监控 goroutine](https://zixizixi.cn/go-concurrency-stability-3-goroutine)
 * [Go 并发稳定性（2）：Go 中 channel 设计的常见误区](https://zixizixi.cn/go-concurrency-stability-2-channel)
 * [Go 并发稳定性（1）：select 使用不当引发的三类并发问题](https://zixizixi.cn/go-concurrency-stability-1-select)
@@ -28,8 +30,6 @@
 * [Go 语言面向对象编程特性的实现](https://zixizixi.cn/golang-oop)
 * [Go 模块 verifying xxx/go.mod: checksum mismatch 问题处理](https://zixizixi.cn/go-modules-verifying-checksum-mismatch)
 * [Windows 系统打印机相关操作命令](https://zixizixi.cn/windows-printer-printui-wmic-powershell)
-* [Linux 系统使用 CUPS 打印文件相关命令](https://zixizixi.cn/linux-unix-cups-printers-shell-command)
-* [JetBrains 系列 IDE 实用插件](https://zixizixi.cn/jetbrains-ide-plugins)
 
 
 
